@@ -4,7 +4,7 @@ import streamlit as st
 if "pessoas" not in st.session_state:
     st.session_state.pessoas = []
 
-st.title("👥 Sistema de Cadastro")
+st.title("Sistema de Cadastro")
 
 opcao = st.sidebar.selectbox(
     "Escolha uma opção:",
